@@ -18,7 +18,7 @@ relogio = Label(
     janela,
     font=("Arial", 50, "bold"),
     background="black",
-    foreground="blue"
+    foreground="pink"
 )
 relogio.pack(anchor="center", pady=150, fill="both", expand=True)
 
