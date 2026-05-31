@@ -18,10 +18,15 @@ relogio = Label(
     janela,
     font=("Arial", 50, "bold"),
     background="black",
-    foreground="pink"
+    foreground="orange",
 )
 relogio.pack(anchor="center", pady=150, fill="both", expand=True)
 
 atualizar_hora()
 
 janela.mainloop()
+
+#Data dentro do relógio
+from tkinter import *
+from time import strftime
+
